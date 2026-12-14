@@ -114,12 +114,12 @@ wireguard_client_private_key: !vault |
 # wireguard_client_endpoint: 37.58.60.151:58237
 #
 # de3.wg.ivpn.net (IPv4)
-# wireguard_client_public_key: CugQQtD8YJKRwS5IukNWkMcyqOzlOxfGRPhGeQRAb2Y=
-# wireguard_client_endpoint: 146.70.160.170:58237
+wireguard_client_public_key: CugQQtD8YJKRwS5IukNWkMcyqOzlOxfGRPhGeQRAb2Y=
+wireguard_client_endpoint: 146.70.160.170:58237
 #
 # de4.wg.ivpn.net (IPv4)
-wireguard_client_public_key: mS3/WpXjnMAMmXjSpd4nFzx9HSE3ubv2WyjpyH2REgs=
-wireguard_client_endpoint: 185.102.219.26:58237
+# wireguard_client_public_key: mS3/WpXjnMAMmXjSpd4nFzx9HSE3ubv2WyjpyH2REgs=
+# wireguard_client_endpoint: 185.102.219.26:58237
 # END: IVPN
 
 wireguard_client_addresses:
